@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tư vấn Xanh - tư vấn vận hành dành cho chủ cửa hàng nhỏ.">
+  <meta name="description" content="Tư vấn Xanh - tư vấn chuyển đổi số dành cho chủ cửa hàng nhỏ.">
   <title>Tư vấn Xanh</title>
   <style>
     :root {
@@ -343,6 +343,9 @@
 
     .registration-form .button {
       width: 100%;
+      border: 1px solid var(--green-700);
+      background: var(--green-100);
+      color: var(--green-900);
     }
 
     .form-status {
@@ -372,10 +375,17 @@
     @media (max-width: 820px) {
       .header-inner {
         min-height: 64px;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        padding-block: 10px;
       }
 
-      .nav a:not(.header-cta) {
-        display: none;
+      .nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+        font-size: 14px;
       }
 
       .header-cta {
@@ -474,11 +484,11 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
         <div>
-          <p class="eyebrow">Tư vấn dành cho cửa hàng nhỏ</p>
-          <h1 id="hero-title">Vận hành dễ dàng hơn mỗi ngày</h1>
+          <p class="eyebrow">Chuyển đổi số cho cửa hàng nhỏ</p>
+          <h1 id="hero-title">Làm chủ cửa hàng, nhẹ nhàng hơn mỗi ngày</h1>
           <p class="hero-copy">
-            Tư vấn Xanh giúp chủ cửa hàng làm rõ nhu cầu, chọn giải pháp phù hợp
-            và tiết kiệm thời gian cho công việc vận hành.
+            Tư vấn Xanh giúp bạn chọn công cụ số phù hợp để quản lý cửa hàng
+            gọn gàng hơn và có thêm thời gian phục vụ khách.
           </p>
           <a class="button" href="#dang-ky">Đăng ký tư vấn</a>
         </div>
@@ -497,23 +507,23 @@
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Vì sao chọn chúng tôi</p>
-          <h2 id="benefit-title">Giải pháp gọn, rõ và sát nhu cầu</h2>
+          <h2 id="benefit-title">Công nghệ phù hợp, không phức tạp</h2>
         </div>
         <div class="benefit-grid">
           <article class="benefit-card">
             <div class="benefit-icon" aria-hidden="true">1</div>
             <h3>Dễ hiểu</h3>
-            <p>Lời khuyên rõ ràng, dùng ngôn ngữ gần gũi và dễ áp dụng.</p>
+            <p>Hiểu công cụ và cách dùng qua hướng dẫn gần gũi, dễ áp dụng.</p>
           </article>
           <article class="benefit-card">
             <div class="benefit-icon" aria-hidden="true">2</div>
             <h3>Đúng nhu cầu</h3>
-            <p>Đề xuất dựa trên quy mô, mục tiêu và năng lực của cửa hàng.</p>
+            <p>Chọn giải pháp số theo đúng quy mô và cách cửa hàng đang hoạt động.</p>
           </article>
           <article class="benefit-card">
             <div class="benefit-icon" aria-hidden="true">3</div>
             <h3>Tiết kiệm thời gian</h3>
-            <p>Giảm khảo sát trùng lặp và tập trung vào những việc quan trọng.</p>
+            <p>Đơn giản hóa việc quản lý để bạn tập trung vào khách hàng.</p>
           </article>
         </div>
       </div>
@@ -550,7 +560,7 @@
         <div class="cta-copy">
           <p class="eyebrow" style="color: #86efac">Bắt đầu ngay</p>
           <h2 id="cta-title">Cần tư vấn cho cửa hàng của bạn?</h2>
-          <p>Để lại thông tin minh họa. Form này chưa gửi hoặc lưu dữ liệu.</p>
+          <p>Để lại thông tin trong biểu mẫu minh họa. Dữ liệu không được gửi đi hoặc lưu lại.</p>
         </div>
         <form class="registration-form" id="registration-form">
           <div class="form-field">
@@ -565,8 +575,7 @@
             <label for="need">Nhu cầu</label>
             <textarea id="need" name="need" required></textarea>
           </div>
-          <button class="button" type="submit">Gửi yêu cầu</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <button class="button" type="button">Gửi yêu cầu</button>
         </form>
       </div>
     </section>
@@ -575,19 +584,9 @@
   <footer class="site-footer" id="lien-he">
     <div class="container footer-inner">
       <p><strong>Tư vấn Xanh</strong></p>
-      <p>Email: lienhe@tuvanxanh.vn &nbsp; | &nbsp; Điện thoại: 0901 234 567</p>
+      <p>Email: lienhe@tuvanxanh.example.com &nbsp; | &nbsp; Điện thoại: 0900 000 000</p>
     </div>
   </footer>
 
-  <script>
-    const form = document.getElementById("registration-form");
-    const status = document.getElementById("form-status");
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      status.textContent = "Đã ghi nhận yêu cầu minh họa. Cảm ơn bạn!";
-      form.reset();
-    });
-  </script>
 </body>
 </html>
